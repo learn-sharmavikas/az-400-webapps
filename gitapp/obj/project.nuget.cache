@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "vTruieOHiFAFVl/fFhfaDNfL2QUuW22uyW5RU/BfYLPmOgVanSkaF4xV18ruK2PBmOaqoNcKRp7+6yefMF3PoA==",
+  "success": true,
+  "projectFilePath": "/Volumes/SanDisk/AZ-400/VisualStudioProjects/gitapp/gitapp/gitapp.csproj",
+  "expectedPackageFiles": [
+    "/Users/neovidal/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/neovidal/.nuget/packages/microsoft.netcore.app.host.osx-x64/6.0.31/microsoft.netcore.app.host.osx-x64.6.0.31.nupkg.sha512",
+    "/Users/neovidal/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
